@@ -1,0 +1,42 @@
+:root {
+  --primary-yellow: #FFD400;   /* Lemon Yellow */
+  --brand-purple: #7C3AED;     /* Electric Purple */
+  --warm-amber: #FF9500;       /* Secondary Orange */
+  --festive-red: #EF4444;      /* Highlight & Reward */
+  --soft-lavender: #F5E6FF;    /* Accent Tint */
+  --light-cream: #FFFDF5;      /* Surface Neutral */
+  --base-canvas: #FFFFFF;      /* Pure White */
+  --dark-charcoal: #1F2937;    /* Text & Dark Neutral */
+}
+
+body {
+  background-color: var(--light-cream);
+  color: var(--dark-charcoal);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.bg-primary-yellow { background-color: var(--primary-yellow); }
+.text-primary-yellow { color: var(--primary-yellow); }
+
+.bg-brand-purple { background-color: var(--brand-purple); }
+.text-brand-purple { color: var(--brand-purple); }
+.border-brand-purple { border-color: var(--brand-purple); }
+
+.bg-warm-amber { background-color: var(--warm-amber); }
+.text-warm-amber { color: var(--warm-amber); }
+
+.bg-festive-red { background-color: var(--festive-red); }
+.text-festive-red { color: var(--festive-red); }
+
+.bg-soft-lavender { background-color: var(--soft-lavender); }
+.bg-light-cream { background-color: var(--light-cream); }
+.bg-base-canvas { background-color: var(--base-canvas); }
+.text-dark-charcoal { color: var(--dark-charcoal); }
+
+/* Gradasi Resmi Revisi */
+.grad-yellow-amber {
+  background: linear-gradient(90deg, #FFD400 0%, #FF9500 100%);
+}
+.grad-purple-lavender {
+  background: linear-gradient(90deg, #7C3AED 0%, #F5E6FF 100%);
+}
