@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Kontak Admin — Kantor Cabang Lemomo Kabupaten Sukabumi</title>
+  <meta name="description" content="Hubungi Admin Kantor Cabang Lemomo Kabupaten Sukabumi melalui formulir WhatsApp terformat atau kunjungi Instagram resmi @lemomo.kabsukabumi." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['"Plus Jakarta Sans"', 'sans-serif'] },
+          colors: {
+            lemomo: {
+              yellow: '#FFD000',
+              yellowHover: '#F2C200',
+              dark: '#111827',
+              card: '#18181B',
+              muted: '#52525B',
+              border: '#E4E4E7'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { background-color: #FFFFFF; color: #111827; padding-bottom: 78px; }
+    @media (min-width: 768px) { body { padding-bottom: 0; } }
+    .bg-dot-pattern {
+      background-image: radial-gradient(#E4E4E7 1.15px, transparent 1.15px);
+      background-size: 20px 20px;
+    }
+    .nav-active-desktop { background-color: #111827; color: #FFD000; font-weight: 700; }
+    .bottom-nav-active .icon-pill { background-color: #FFD000; color: #111827; }
+    .bottom-nav-active span { color: #111827; font-weight: 700; }
+    .pb-safe { padding-bottom: env(safe-area-inset-bottom, 0px); }
+  </style>
+</head>
+<body class="antialiased selection:bg-[#FFD000] selection:text-[#111827]">
+
+  <!-- TOP ANNOUNCEMENT BAR -->
+  <div class="bg-[#111827] text-white text-[11px] sm:text-xs py-2 px-4">
+    <div class="max-w-6xl mx-auto flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2 truncate">
+        <span class="inline-block w-2 h-2 rounded-full bg-[#FFD000] shrink-0"></span>
+        <span class="truncate">Kantor Cabang Resmi <strong class="text-[#FFD000]">Lemomo Kabupaten Sukabumi</strong></span>
+      </div>
+      <div class="flex items-center gap-3 shrink-0">
+        <span class="hidden sm:inline text-zinc-300">Sen–Jum 08.00–20.00 | Sab–Min 08.00–16.00 WIB</span>
+        <span class="live-status-badge inline-flex items-center gap-1.5 font-bold px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">
+          <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+          <span>Buka</span>
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN NAVBAR -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-zinc-200/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <a href="index.html" class="flex items-center gap-2.5 shrink-0">
+        <div class="w-10 h-10 rounded-xl bg-[#FFD000] border-2 border-[#111827] flex items-center justify-center shadow-[2px_2px_0px_#111827]">
+          <i data-lucide="shopping-bag" class="w-5 h-5 text-[#111827]"></i>
+        </div>
+        <div class="leading-tight">
+          <span class="font-extrabold text-xl tracking-tight text-[#111827] block">lemomo</span>
+          <span class="text-[11px] font-bold text-zinc-500 block -mt-0.5">Kab. Sukabumi</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-1 bg-zinc-100 p-1 rounded-full border border-zinc-200">
+        <a href="index.html" class="px-4 py-1.5 rounded-full text-xs font-semibold text-zinc-600 hover:text-[#111827] transition-all">Beranda</a>
+        <a href="layanan.html" class="px-4 py-1.5 rounded-full text-xs font-semibold text-zinc-600 hover:text-[#111827] transition-all">Layanan</a>
+        <a href="cara-kerja.html" class="px-4 py-1.5 rounded-full text-xs font-semibold text-zinc-600 hover:text-[#111827] transition-all">Cara Kerja</a>
+        <a href="lokasi.html" class="px-4 py-1.5 rounded-full text-xs font-semibold text-zinc-600 hover:text-[#111827] transition-all">Lokasi</a>
+        <a href="kontak.html" class="nav-active-desktop px-4 py-1.5 rounded-full text-xs transition-all">Kontak</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <a href="https://www.instagram.com/lemomo.kabsukabumi" target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-zinc-100 hover:bg-zinc-200 text-xs font-bold text-[#111827] transition-colors">
+          <i data-lucide="instagram" class="w-3.5 h-3.5"></i>
+          <span class="hidden sm:inline">@lemomo.kabsukabumi</span>
+          <span class="sm:hidden">IG Cabang</span>
+        </a>
+        <button id="open-drawer-btn" aria-label="Buka Menu" class="md:hidden p-2 rounded-xl border border-zinc-200 bg-zinc-50 text-[#111827]">
+          <i data-lucide="menu" class="w-5 h-5"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE SLIDE-OVER DRAWER -->
+  <div id="mobile-drawer-backdrop" class="fixed inset-0 z-50 bg-black/50 backdrop-blur-xs hidden md:hidden"></div>
+  <aside id="mobile-drawer" class="fixed top-0 right-0 bottom-0 z-50 w-72 bg-white border-l border-zinc-200 transform translate-x-full transition-transform duration-300 ease-out md:hidden flex flex-col">
+    <div class="p-4 border-b border-zinc-200 flex items-center justify-between bg-[#FFD000]">
+      <span class="font-extrabold text-base text-[#111827]">Lemomo Sukabumi</span>
+      <button id="close-drawer-btn" class="p-1.5 rounded-lg bg-white text-[#111827]"><i data-lucide="x" class="w-5 h-5"></i></button>
+    </div>
+    <div class="p-4 space-y-1.5 flex-1">
+      <a href="index.html" class="flex items-center gap-3 px-3.5 py-3 rounded-xl text-sm font-semibold text-zinc-700 hover:bg-zinc-100"><i data-lucide="home" class="w-4 h-4"></i> Beranda</a>
+      <a href="layanan.html" class="flex items-center gap-3 px-3.5 py-3 rounded-xl text-sm font-semibold text-zinc-700 hover:bg-zinc-100"><i data-lucide="layers" class="w-4 h-4"></i> Layanan & Fitur</a>
+      <a href="cara-kerja.html" class="flex items-center gap-3 px-3.5 py-3 rounded-xl text-sm font-semibold text-zinc-700 hover:bg-zinc-100"><i data-lucide="list-checks" class="w-4 h-4"></i> Cara Kerja & FAQ</a>
+      <a href="lokasi.html" class="flex items-center gap-3 px-3.5 py-3 rounded-xl text-sm font-semibold text-zinc-700 hover:bg-zinc-100"><i data-lucide="map-pin" class="w-4 h-4"></i> Lokasi & Jadwal</a>
+      <a href="kontak.html" class="flex items-center gap-3 px-3.5 py-3 rounded-xl text-sm font-bold bg-[#111827] text-[#FFD000]"><i data-lucide="message-circle" class="w-4 h-4"></i> Hubungi Kami</a>
+    </div>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main>
+    <!-- Header Halaman -->
+    <section class="bg-dot-pattern border-b border-zinc-200 py-10 sm:py-14">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="inline-flex items-center gap-2 text-xs font-bold text-zinc-500 mb-3">
+          <a href="index.html" class="hover:text-[#111827]">Beranda</a>
+          <span>/</span>
+          <span class="text-[#111827] bg-[#FFD000] px-2.5 py-0.5 rounded-full">Kontak Admin</span>
+        </div>
+        <h1 class="text-2xl sm:text-4xl font-extrabold text-[#111827] tracking-tight max-w-2xl">
+          Hubungi Admin Cabang <span class="underline decoration-[#FFD000] decoration-4 underline-offset-4">Sukabumi</span>
+        </h1>
+        <p class="text-sm sm:text-base text-zinc-600 mt-3 max-w-2xl leading-relaxed">
+          Kirim pesan terformat langsung ke WhatsApp Admin Cabang Kabupaten Sukabumi atau kunjungi profil Instagram resmi cabang.
+        </p>
+      </div>
+    </section>
+
+    <!-- Kanal Kontak & Form -->
+    <section class="py-10 sm:py-14 bg-zinc-50">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+          <!-- Kolom Kiri: Kanal Resmi -->
+          <div class="lg:col-span-5 space-y-4">
+            <a href="https://www.instagram.com/lemomo.kabsukabumi" target="_blank" rel="noopener noreferrer"
+               class="block bg-[#111827] text-white rounded-3xl p-5 border-2 border-[#111827] shadow-[5px_5px_0px_#FFD000] hover:translate-y-0.5 transition-all">
+              <div class="flex items-center gap-3.5">
+                <div class="w-12 h-12 rounded-2xl bg-[#FFD000] flex items-center justify-center shrink-0">
+                  <i data-lucide="instagram" class="w-6 h-6 text-[#111827]"></i>
+                </div>
+                <div class="min-w-0 flex-1">
+                  <p class="text-[11px] font-extrabold uppercase tracking-wider text-[#FFD000]">Instagram Resmi Cabang</p>
+                  <p class="font-extrabold text-sm sm:text-base text-white truncate">@lemomo.kabsukabumi</p>
+                  <p class="text-xs text-zinc-400 mt-0.5">Info lokasi, kegiatan cabang & pembaruan</p>
+                </div>
+                <i data-lucide="external-link" class="w-4 h-4 text-[#FFD000] shrink-0"></i>
+              </div>
+            </a>
+
+            <div class="bg-white rounded-3xl p-6 border-2 border-zinc-200 space-y-3 text-xs">
+              <p class="font-extrabold text-sm text-[#111827]">Kontak Resmi Lemomo Indonesia</p>
+              <div class="flex items-center justify-between py-2 border-b border-zinc-100">
+                <span class="text-zinc-500">WhatsApp Pusat</span>
+                <span class="font-bold text-[#111827]">+62 823-1204-7941</span>
+              </div>
+              <div class="flex items-center justify-between py-2 border-b border-zinc-100">
+                <span class="text-zinc-500">Email Layanan</span>
+                <span class="font-bold text-[#111827]">care@lemomoid.com</span>
+              </div>
+              <div class="flex items-center justify-between py-2 border-b border-zinc-100">
+                <span class="text-zinc-500">Website Utama</span>
+                <a href="https://lemomo.id/" target="_blank" rel="noopener noreferrer" class="font-extrabold text-[#111827] underline decoration-[#FFD000] decoration-2">lemomo.id</a>
+              </div>
+              <div class="pt-1 text-zinc-600 leading-relaxed">
+                <strong class="text-[#111827]">Jam Cabang Sukabumi:</strong><br>
+                Senin – Jumat: 08.00 – 20.00 WIB<br>
+                Sabtu – Minggu: 08.00 – 16.00 WIB
+              </div>
+            </div>
+          </div>
+
+          <!-- Kolom Kanan: Formulir Kirim Pesan WA -->
+          <div class="lg:col-span-7 bg-white rounded-3xl p-6 sm:p-8 border-2 border-[#111827] shadow-[6px_6px_0px_#FFD000]">
+            <h2 class="text-lg sm:text-xl font-extrabold text-[#111827] mb-1">Formulir Konsultasi Cabang</h2>
+            <p class="text-xs text-zinc-500 mb-5">Lengkapi data di bawah ini untuk membuat pesan otomatis ke WhatsApp Admin.</p>
+
+            <form id="contact-form" class="space-y-4">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="input-name" class="block text-xs font-extrabold text-[#111827] mb-1.5">Nama Lengkap</label>
+                  <input type="text" id="input-name" required placeholder="Contoh: Rina Marlina"
+                         class="w-full px-4 py-3 rounded-xl border-2 border-zinc-200 text-sm focus:outline-none focus:border-[#111827]">
+                </div>
+                <div>
+                  <label for="input-district" class="block text-xs font-extrabold text-[#111827] mb-1.5">Kecamatan (Kab. Sukabumi)</label>
+                  <input type="text" id="input-district" list="sukabumi-districts" required placeholder="Contoh: Cikembar"
+                         class="w-full px-4 py-3 rounded-xl border-2 border-zinc-200 text-sm focus:outline-none focus:border-[#111827]">
+                  <datalist id="sukabumi-districts">
+                    <option value="Cikembar"><option value="Cibadak"><option value="Cisaat"><option value="Cicurug">
+                    <option value="Parungkuda"><option value="Pelabuhanratu"><option value="Sukaraja"><option value="Nagrak">
+                    <option value="Warungkiara"><option value="Jampang Tengah"><option value="Cisolok">
+                  </datalist>
+                </div>
+              </div>
+
+              <div>
+                <label for="input-topic" class="block text-xs font-extrabold text-[#111827] mb-1.5">Topik Keperluan</label>
+                <select id="input-topic" class="w-full px-4 py-3 rounded-xl border-2 border-zinc-200 text-sm bg-white font-medium focus:outline-none focus:border-[#111827]">
+                  <option value="Panduan Daftar & Penggunaan Aplikasi">Panduan Daftar & Penggunaan Aplikasi</option>
+                  <option value="Tanya Fitur Blind Box & Titip Jual 24 Jam">Tanya Fitur Blind Box & Titip Jual 24 Jam</option>
+                  <option value="Minta Alamat Lengkap / Shareloc Kantor Cabang">Minta Alamat Lengkap / Shareloc Kantor Cabang</option>
+                  <option value="Informasi Komunitas Sukabumi">Informasi Komunitas Sukabumi</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="input-message" class="block text-xs font-extrabold text-[#111827] mb-1.5">Pesan Singkat</label>
+                <textarea id="input-message" rows="3" required placeholder="Tuliskan pertanyaan atau waktu kunjungan Anda..."
+                          class="w-full px-4 py-3 rounded-xl border-2 border-zinc-200 text-sm focus:outline-none focus:border-[#111827]"></textarea>
+              </div>
+
+              <button type="submit" class="w-full inline-flex items-center justify-center gap-2 bg-[#FFD000] hover:bg-[#F2C200] text-[#111827] border-2 border-[#111827] font-extrabold text-sm py-3.5 px-5 rounded-2xl shadow-[4px_4px_0px_#111827] active:translate-y-0.5 transition-all">
+                <i data-lucide="send" class="w-4 h-4"></i>
+                Kirim ke WhatsApp Admin Cabang
+              </button>
+              <p class="text-[11px] text-zinc-500 text-center">Pesan otomatis terformat dan membuka aplikasi WhatsApp Anda.</p>
+            </form>
+          </div>
+        </div>
+
+        <!-- Navigasi Bawah Halaman -->
+        <div class="flex items-center justify-between pt-4">
+          <a href="lokasi.html" class="inline-flex items-center gap-1.5 text-xs font-extrabold text-zinc-600 hover:text-[#111827]">
+            <i data-lucide="arrow-left" class="w-4 h-4"></i> Sebelumnya: Lokasi & Jadwal
+          </a>
+          <a href="index.html" class="inline-flex items-center gap-2 px-5 py-3 rounded-2xl bg-[#111827] text-[#FFD000] text-xs font-extrabold">
+            Kembali ke Beranda <i data-lucide="home" class="w-4 h-4"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#111827] text-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 pb-8 border-b border-zinc-800">
+        <div class="md:col-span-5 space-y-3">
+          <div class="flex items-center gap-2.5">
+            <div class="w-9 h-9 rounded-xl bg-[#FFD000] flex items-center justify-center">
+              <i data-lucide="shopping-bag" class="w-5 h-5 text-[#111827]"></i>
+            </div>
+            <span class="font-extrabold text-lg text-white">Lemomo Kabupaten Sukabumi</span>
+          </div>
+          <p class="text-xs text-zinc-400 leading-relaxed">
+            Kantor cabang layanan informasi, panduan aplikasi, dan komunitas pengguna Lemomo Indonesia untuk wilayah Kabupaten Sukabumi.
+          </p>
+          <a href="https://www.instagram.com/lemomo.kabsukabumi" target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-zinc-900 border border-zinc-700 text-xs font-bold text-[#FFD000] hover:bg-zinc-800 transition-colors">
+            <i data-lucide="instagram" class="w-4 h-4"></i>
+            @lemomo.kabsukabumi
+          </a>
+        </div>
+
+        <div class="md:col-span-3 space-y-2.5 text-xs">
+          <p class="font-extrabold text-[#FFD000] uppercase tracking-wider">Navigasi Halaman</p>
+          <ul class="space-y-2 text-zinc-300">
+            <li><a href="index.html" class="text-white font-bold">Beranda</a></li>
+            <li><a href="layanan.html" class="hover:text-[#FFD000]">Layanan & Fitur</a></li>
+            <li><a href="cara-kerja.html" class="hover:text-[#FFD000]">Cara Kerja & FAQ</a></li>
+            <li><a href="lokasi.html" class="hover:text-[#FFD000]">Lokasi & Jadwal</a></li>
+            <li><a href="kontak.html" class="hover:text-[#FFD000]">Kontak Admin</a></li>
+          </ul>
+        </div>
+
+        <div class="md:col-span-4 space-y-2 text-xs text-zinc-400">
+          <p class="font-extrabold text-[#FFD000] uppercase tracking-wider">Kantor Pusat Lemomo</p>
+          <p>Mandiri Inhealth Tower, Jl. Prof. DR. Satrio Kav. E-IV No.6, Lantai 27 unit D&E, Jakarta Selatan.</p>
+          <p>Website Pusat: <a href="https://lemomo.id/" target="_blank" rel="noopener noreferrer" class="text-white font-semibold hover:underline">lemomo.id</a></p>
+          <p>Jam Cabang: Sen–Jum 08.00–20.00 | Sab–Min 08.00–16.00 WIB</p>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-zinc-500">
+        <p>© 2026 Kantor Cabang Lemomo Kabupaten Sukabumi.</p>
+        <p>Ekosistem Aplikasi E-Commerce Lemomo Indonesia</p>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- MOBILE BOTTOM NAVIGATION BAR -->
+  <nav aria-label="Navigasi Bawah Mobile" class="fixed bottom-0 inset-x-0 z-40 md:hidden bg-white border-t border-zinc-200 pb-safe shadow-[0_-4px_20px_rgba(0,0,0,0.06)]">
+    <div class="grid grid-cols-5 h-16">
+      <a href="index.html" class="flex flex-col items-center justify-center gap-1 text-[10px] font-medium text-zinc-500">
+        <span class="icon-pill px-3 py-1 rounded-full"><i data-lucide="home" class="w-4 h-4"></i></span>
+        <span>Beranda</span>
+      </a>
+      <a href="layanan.html" class="flex flex-col items-center justify-center gap-1 text-[10px] font-medium text-zinc-500">
+        <span class="icon-pill px-3 py-1 rounded-full"><i data-lucide="layers" class="w-4 h-4"></i></span>
+        <span>Layanan</span>
+      </a>
+      <a href="cara-kerja.html" class="flex flex-col items-center justify-center gap-1 text-[10px] font-medium text-zinc-500">
+        <span class="icon-pill px-3 py-1 rounded-full"><i data-lucide="list-checks" class="w-4 h-4"></i></span>
+        <span>Panduan</span>
+      </a>
+      <a href="lokasi.html" class="flex flex-col items-center justify-center gap-1 text-[10px] font-medium text-zinc-500">
+        <span class="icon-pill px-3 py-1 rounded-full"><i data-lucide="map-pin" class="w-4 h-4"></i></span>
+        <span>Lokasi</span>
+      </a>
+      <a href="kontak.html" class="bottom-nav-active flex flex-col items-center justify-center gap-1 text-[10px] font-medium text-zinc-500">
+        <span class="icon-pill px-3 py-1 rounded-full"><i data-lucide="message-circle" class="w-4 h-4"></i></span>
+        <span>Kontak</span>
+      </a>
+    </div>
+  </nav>
+
+  <script>
+    lucide.createIcons();
+
+    const drawer = document.getElementById('mobile-drawer');
+    const backdrop = document.getElementById('mobile-drawer-backdrop');
+    document.getElementById('open-drawer-btn').addEventListener('click', () => {
+      backdrop.classList.remove('hidden');
+      requestAnimationFrame(() => drawer.classList.remove('translate-x-full'));
+    });
+    const closeDrawer = () => {
+      drawer.classList.add('translate-x-full');
+      setTimeout(() => backdrop.classList.add('hidden'), 280);
+    };
+    document.getElementById('close-drawer-btn').addEventListener('click', closeDrawer);
+    backdrop.addEventListener('click', closeDrawer);
+
+    // Ganti nomor WhatsApp di bawah ini dengan nomor resmi Admin Cabang Kab. Sukabumi
+    const ADMIN_WA_NUMBER = '6282312047941';
+
+    document.getElementById('contact-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const name = document.getElementById('input-name').value.trim();
+      const district = document.getElementById('input-district').value.trim();
+      const topic = document.getElementById('input-topic').value;
+      const message = document.getElementById('input-message').value.trim();
+
+      const text = `Halo Admin Lemomo Cabang Kab. Sukabumi,\n\nNama: ${name}\nKecamatan: ${district}\nKeperluan: ${topic}\nPesan: ${message}`;
+      window.open(`https://wa.me/${ADMIN_WA_NUMBER}?text=${encodeURIComponent(text)}`, '_blank', 'noopener,noreferrer');
+    });
+
+    function updateBranchStatus() {
+      const nowWIB = new Date(new Date().toLocaleString('en-US', { timeZone: 'Asia/Jakarta' }));
+      const day = nowWIB.getDay();
+      const minutes = nowWIB.getHours() * 60 + nowWIB.getMinutes();
+      const isWeekday = day >= 1 && day <= 5;
+      const isOpen = isWeekday ? (minutes >= 480 && minutes < 1200) : (minutes >= 480 && minutes < 960);
+
+      document.querySelectorAll('.live-status-badge').forEach(badge => {
+        const dot = badge.querySelector('span:first-child');
+        const label = badge.querySelector('span:last-child');
+        if (isOpen) {
+          badge.className = 'live-status-badge inline-flex items-center gap-1.5 font-bold px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/30';
+          dot.className = 'w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse';
+          label.textContent = 'Buka';
+        } else {
+          badge.className = 'live-status-badge inline-flex items-center gap-1.5 font-bold px-2 py-0.5 rounded-full bg-rose-500/20 text-rose-300 border border-rose-500/30';
+          dot.className = 'w-1.5 h-1.5 rounded-full bg-rose-400';
+          label.textContent = 'Tutup';
+        }
+      });
+    }
+    updateBranchStatus();
+    setInterval(updateBranchStatus, 60000);
+  </script>
+</body>
+</html>
